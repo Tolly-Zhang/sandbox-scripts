@@ -1,0 +1,20 @@
+{
+    "target_folder": "files",
+    "date_separator": "-",
+    "time_value": "12:00:00",
+    "dry_run": false,
+    "recursive": false,
+    "image_extensions": [".jpg", ".jpeg", ".png", ".heic", ".tif", ".tiff"],
+    "video_extensions": [".mp4", ".mov", ".m4v"],
+    "date_prefix_length": 10,
+    "skip_invalid_day": true,
+    "invalid_day_values": ["00"],
+    "overwrite_original": true,
+    "use_local_timezone_for_video": true,
+    "manual_timezone_offset": null,
+    "exiftool_path": null,
+    "extra_exiftool_args": [],
+    "log_file": null,
+    "exclude_patterns": ["*.tmp"],
+    "encoding": "UTF8"
+}
