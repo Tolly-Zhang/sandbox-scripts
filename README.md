@@ -24,6 +24,7 @@ Each one can be downloaded as a `.zip` file by clicking the **Download ZIP** bad
 | [[2]](macros/pdf-open-page)  | PDF Open Page          | Opens a PDF directly to a requested page.                    |
 
 ## Scripts
-|              #              | Name         | Description                                          |
-| :-------------------------: | :----------- | :--------------------------------------------------- |
-| [[1]](scripts/pdf-underlay) | PDF Underlay | Adds an underlay to PDF files using a reference PDF. |
+|              #               | Name          | Description                                          |
+| :--------------------------: | :------------ | :--------------------------------------------------- |
+| [[1]](scripts/pdf-underlay)  | PDF Underlay  | Adds an underlay to PDF files using a reference PDF. |
+| [[2]](scripts/metadata-tool) | Metadata Tool | Overwrites metadata in image and video files.        |
